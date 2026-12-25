@@ -1,57 +1,20 @@
+# PHP Rent-a-Car
 
-# 🚗 PHP Rent-a-Car System
+A car rental management system in plain PHP and MySQL. It covers the cars, rental requests, customer accounts and each customer's rentals.
 
-[PHP Rent-a-Car](https://github.com/alexmihalascu/php_rentacar) is a car rental management system built in vanilla PHP. This project is designed to streamline the car rental process, making it easy to manage bookings, client information, and vehicle inventory.
+## Setup
 
-## 📋 Requirements
+You need [XAMPP](https://www.apachefriends.org) with Apache and MySQL.
 
-- **XAMPP**: Download and install XAMPP to set up a local server environment for this project.
-- **PHPMyAdmin**: Used for database management.
-- **MySQL**: Used for database.
-
-## 🚀 Installation Steps
-
-1. **Clone the Repository**:
+1. Clone the repository into the `htdocs` folder of your XAMPP installation:
    ```bash
+   cd C:/xampp/htdocs
    git clone https://github.com/alexmihalascu/php_rentacar.git
    ```
+2. Start Apache and MySQL from the XAMPP control panel.
+3. In [phpMyAdmin](http://localhost/phpmyadmin), create a database named `InchirieriAuto` and import `inchireri auto baza de date.sql`. If your MySQL login is not `root` with an empty password, change it in `configurare_bd.php`.
+4. Open [http://localhost/php_rentacar](http://localhost/php_rentacar).
 
-2. **Move Project to XAMPP’s htdocs Folder**:
-   - Copy the project folder into the `htdocs` directory in your XAMPP installation. Example path:
-     ```bash
-     C:/xampp/htdocs/php_rentacar
-     ```
+## License
 
-3. **Start XAMPP**:
-   - Launch XAMPP and start **Apache** and **MySQL** modules.
-
-4. **Create the Database**:
-   - Open your browser and go to [http://localhost/phpmyadmin](http://localhost/phpmyadmin).
-   - Create a new database named `InchirieriAuto`.
-
-5. **Update Database Connection in Project Files**:
-   - In the project files, locate the configuration file (`configurare_bd.php`) and update it with your database credentials:
-     ```php
-     $host = 'localhost';
-      $utilizator_bd = 'root';
-      $parola_bd = '';
-      $nume_bd = 'InchirieriAuto';
-     ```
-
-6. **Access the Project in the Browser**:
-   - Open your browser and navigate to [http://localhost/php_rentacar](http://localhost/php_rentacar).
-
-## 🛠️ Features
-
-- **Car Management**: Easily add, update, or delete car entries.
-- **Booking System**: Manage rentals, including availability, customer details, and booking history.
-- **Customer Management**: Store customer information for easier management and quick look-up.
-- **Reports**: Generate basic reports based on bookings and availability.
-
-## 🤝 Contributions
-
-Contributions are welcome! Feel free to fork this repository and submit a pull request.
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
+[MIT](LICENSE)
